@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYHRGP9M67"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-QYHRGP9M67');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - JAFF STUDIO | Book Your Free Consultation</title>
+    <meta name="description" content="Ready to transform your business? Contact JAFF STUDIO for a free consultation. Swiss quality at Kurdistan prices. Fast response guaranteed.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        .page-hero {
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 150px 20px 80px;
+        }
+
+        .page-hero h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+
+        .page-hero p {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 80px auto 60px;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.1);
+        }
+
+        .contact-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .contact-card p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+        }
+
+        .contact-card a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .contact-card a:hover {
+            opacity: 0.7;
+        }
+
+        .form-success-message {
+            display: none;
+            padding: 20px;
+            background: rgba(76, 217, 100, 0.15);
+            border: 1px solid rgba(76, 217, 100, 0.3);
+            border-radius: 8px;
+            color: #4CD964;
+            text-align: center;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 1024px) {
+            .contact-methods {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-hero {
+                min-height: 40vh;
+                padding: 120px 20px 60px;
+            }
+
+            .page-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .page-hero p {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="canvas-3d"></canvas>
+    <div class="gradient-overlay"></div>
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <div class="content-layer">
+        <!-- Navigation -->
+        <nav>
+            <a href="/" style="text-decoration: none;">
+                <div class="logo">JAFFSTUDIO</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/">HOME</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/services.html">SERVICES</a></li>
+                <li><a href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a href="/pricing.html">PRICING</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="language-switcher-custom">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <a class="nav-cta" href="/contact.html">LET'S TALK</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a class="mobile-menu-link" href="/">HOME</a></li>
+                <li><a class="mobile-menu-link" href="/about.html">ABOUT</a></li>
+                <li><a class="mobile-menu-link" href="/services.html">SERVICES</a></li>
+                <li><a class="mobile-menu-link" href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a class="mobile-menu-link" href="/pricing.html">PRICING</a></li>
+                <li><a class="mobile-menu-link" href="/contact.html">CONTACT</a></li>
+            </ul>
+            <a class="mobile-menu-cta mobile-menu-link" href="/contact.html">LET'S TALK</a>
+        </div>
+
+        <!-- Hero -->
+        <section class="page-hero">
+            <div>
+                <h1 data-i18n="contact.title">Let's Create Together</h1>
+                <p data-i18n="contact.subtitle">Ready to transform your brand? We respond within 24 hours.</p>
+            </div>
+        </section>
+
+        <!-- Contact Methods -->
+        <section>
+            <div class="contact-methods">
+                <div class="contact-card">
+                    <span class="contact-icon">📧</span>
+                    <h3>Email Us</h3>
+                    <p>For general inquiries and project discussions</p>
+                    <a href="mailto:contact@jaffstudio.com">contact@jaffstudio.com</a>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-icon">💬</span>
+                    <h3>WhatsApp</h3>
+                    <p>Fast response for urgent questions</p>
+                    <a href="https://wa.me/41779075945" target="_blank">+41 77 907 59 45</a>
+                </div>
+
+                <div class="contact-card">
+                    <span class="contact-icon">⚡</span>
+                    <h3>Response Time</h3>
+                    <p>We typically respond within</p>
+                    <strong style="color: #fff; font-size: 1.2rem;">24 Hours</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <p class="section-eyebrow" style="color: #666;" data-i18n="contact.eyebrow">GET IN TOUCH</p>
+            <h2 class="section-title">Send Us a Message</h2>
+            <p class="section-subtitle" data-i18n="contact.form.subtitle">
+                Fill out the form below and we'll get back to you shortly to discuss your project.
+            </p>
+
+            <div class="contact-form-container">
+                <form id="contactForm" action="https://formsubmit.co/contact@jaffstudio.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Contact Form Submission - JAFF STUDIO">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" style="display:none">
+                    <input type="hidden" name="_next" value="https://jaffstudio.com/contact.html?success=true">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" class="form-label" data-i18n="contact.form.name">Your Name *</label>
+                            <input type="text" id="name" name="name" class="form-input"
+                                data-i18n-placeholder="contact.form.namePlaceholder"
+                                placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="company" class="form-label" data-i18n="contact.form.company">Company</label>
+                            <input type="text" id="company" name="company" class="form-input"
+                                data-i18n-placeholder="contact.form.companyPlaceholder"
+                                placeholder="Your Company" />
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" class="form-label" data-i18n="contact.form.email">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                data-i18n-placeholder="contact.form.emailPlaceholder"
+                                placeholder="john@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label" data-i18n="contact.form.phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-input"
+                                data-i18n-placeholder="contact.form.phonePlaceholder"
+                                placeholder="+1 234 567 8900" />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" class="form-label" data-i18n="contact.form.service">Service Interested In *</label>
+                        <select id="service" name="service" class="form-select" required>
+                            <option value="" data-i18n="contact.form.selectService">Select a service...</option>
+                            <option value="AI Solutions" data-i18n="contact.form.aiSolutions">AI Solutions</option>
+                            <option value="Website Development" data-i18n="contact.form.webDev">Website Development</option>
+                            <option value="Social Media Management" data-i18n="contact.form.socialMedia">Social Media Management</option>
+                            <option value="Full Package" data-i18n="contact.form.fullPackage">Full Package (Multiple Services)</option>
+                            <option value="Other" data-i18n="contact.form.other">Other / Consultation</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget" class="form-label">Budget Range</label>
+                        <select id="budget" name="budget" class="form-select">
+                            <option value="">Select budget range...</option>
+                            <option value="$3K-$5K">$3K - $5K</option>
+                            <option value="$5K-$10K">$5K - $10K</option>
+                            <option value="$10K-$20K">$10K - $20K</option>
+                            <option value="$20K+">$20K+</option>
+                            <option value="Not sure">Not sure yet</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label" data-i18n="contact.form.message">Your Message *</label>
+                        <textarea id="message" name="message" class="form-textarea"
+                            data-i18n-placeholder="contact.form.messagePlaceholder"
+                            placeholder="Tell us about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="form-submit-btn" data-i18n="contact.form.submit">Send Message</button>
+
+                    <div class="form-success-message" id="successMessage">
+                        ✓ Thank you! We've received your message and will respond within 24 hours.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Trust Section -->
+        <section class="full-width full-width-white" style="margin-top: 100px;">
+            <p class="section-eyebrow">WHAT TO EXPECT</p>
+            <h2 class="section-title">Our Process</h2>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; max-width: 1200px; margin: 60px auto;">
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 15px;">📩</div>
+                    <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px;">1. You Reach Out</h4>
+                    <p style="color: #666; font-size: 0.95rem;">Fill the form or contact us directly via email/WhatsApp</p>
+                </div>
+
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 15px;">💬</div>
+                    <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px;">2. We Respond</h4>
+                    <p style="color: #666; font-size: 0.95rem;">Within 24 hours with initial questions and next steps</p>
+                </div>
+
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 15px;">📞</div>
+                    <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px;">3. Free Consultation</h4>
+                    <p style="color: #666; font-size: 0.95rem;">30-minute call to understand your needs and goals</p>
+                </div>
+
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 15px;">📋</div>
+                    <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px;">4. Custom Proposal</h4>
+                    <p style="color: #666; font-size: 0.95rem;">Detailed proposal with timeline and transparent pricing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h3 style="font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff;">JAFF STUDIO</h3>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 30px;">Elite AI-Powered Creative Agency</p>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/contact.html">Contact</a>
+            </div>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="https://www.instagram.com/jaffstudio" target="_blank">Instagram</a>
+                <a href="https://twitter.com/jaffstudio" target="_blank">Twitter</a>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-top: 30px;">
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">&copy; 2025 JAFF STUDIO. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <button class="back-to-top">↑</button>
+    <a href="https://wa.me/41779075945" target="_blank" class="whatsapp-widget">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <script src="/assets/js/three-background.js"></script>
+    <script src="/assets/js/translations.js"></script>
+    <script src="/assets/js/main.js"></script>
+    <script>
+        // Show success message if redirected back with success parameter
+        if (window.location.search.includes('success=true')) {
+            document.getElementById('successMessage').style.display = 'block';
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>

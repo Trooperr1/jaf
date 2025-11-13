@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYHRGP9M67"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-QYHRGP9M67');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>Terms of Service - JAFF STUDIO | Service Agreement</title>
+    <meta name="description" content="JAFF STUDIO Terms of Service. Read our service agreement, terms and conditions for using our AI automation, web development, and digital marketing services.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        .legal-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 150px 20px 80px;
+        }
+
+        .legal-page h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .last-updated {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+            margin-bottom: 50px;
+        }
+
+        .legal-page h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            margin: 50px 0 20px;
+            letter-spacing: -1px;
+        }
+
+        .legal-page h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 30px 0 15px;
+        }
+
+        .legal-page p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 20px;
+        }
+
+        .legal-page ul {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .legal-page li {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 10px;
+        }
+
+        .legal-page strong {
+            color: #fff;
+        }
+
+        .legal-page a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        .legal-page a:hover {
+            opacity: 0.7;
+        }
+
+        .contact-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .legal-page h1 {
+                font-size: 2rem;
+            }
+
+            .legal-page h2 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Gradient Overlay -->
+    <div class="gradient-overlay"></div>
+
+    <!-- Floating Orbs -->
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <!-- Content Layer -->
+    <div class="content-layer">
+        <!-- Navigation -->
+        <nav>
+            <a href="/" style="text-decoration: none;">
+                <div class="logo">JAFFSTUDIO</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/">HOME</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/services.html">SERVICES</a></li>
+                <li><a href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a href="/pricing.html">PRICING</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="language-switcher-custom">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <a class="nav-cta" href="/contact.html">LET'S TALK</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a class="mobile-menu-link" href="/">HOME</a></li>
+                <li><a class="mobile-menu-link" href="/about.html">ABOUT</a></li>
+                <li><a class="mobile-menu-link" href="/services.html">SERVICES</a></li>
+                <li><a class="mobile-menu-link" href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a class="mobile-menu-link" href="/pricing.html">PRICING</a></li>
+                <li><a class="mobile-menu-link" href="/contact.html">CONTACT</a></li>
+            </ul>
+            <a class="mobile-menu-cta mobile-menu-link" href="/contact.html">LET'S TALK</a>
+        </div>
+
+        <!-- Legal Content -->
+        <div class="legal-page">
+            <h1>Terms of Service</h1>
+            <p class="last-updated">Last Updated: November 13, 2025</p>
+
+            <p>
+                Welcome to JAFF STUDIO. These Terms of Service ("Terms") govern your use of our website and services. By accessing our website or engaging our services, you agree to be bound by these Terms.
+            </p>
+
+            <p>
+                Please read these Terms carefully before using our services. If you do not agree with any part of these Terms, you may not use our services.
+            </p>
+
+            <h2>1. Services Overview</h2>
+
+            <p>
+                JAFF STUDIO provides digital services including but not limited to:
+            </p>
+            <ul>
+                <li>AI automation and chatbot development</li>
+                <li>Website design and development</li>
+                <li>E-commerce solutions</li>
+                <li>Social media management and marketing</li>
+                <li>Digital strategy consulting</li>
+                <li>Related digital services as agreed upon</li>
+            </ul>
+
+            <p>
+                Specific terms for each service engagement will be outlined in individual project proposals, statements of work, or service agreements.
+            </p>
+
+            <h2>2. Acceptance of Terms</h2>
+
+            <p>
+                By using our website or services, you acknowledge that you have read, understood, and agree to be bound by these Terms and our <a href="/legal/privacy-policy.html">Privacy Policy</a>.
+            </p>
+
+            <p>
+                We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting to our website. Your continued use of our services after changes constitutes acceptance of the modified Terms.
+            </p>
+
+            <h2>3. Service Agreements and Project Terms</h2>
+
+            <h3>3.1 Project Proposals</h3>
+            <p>
+                Each project begins with a detailed proposal outlining scope, deliverables, timeline, and pricing. The proposal becomes binding upon your written acceptance (email acceptance is sufficient).
+            </p>
+
+            <h3>3.2 Project Scope</h3>
+            <p>
+                Services will be delivered according to the agreed scope. Any changes to scope ("scope creep") may result in additional fees and timeline adjustments, which will be communicated and agreed upon before proceeding.
+            </p>
+
+            <h3>3.3 Timelines</h3>
+            <p>
+                We commit to delivering projects within the agreed timeline. Timelines are subject to:
+            </p>
+            <ul>
+                <li>Timely provision of required materials and feedback from the client</li>
+                <li>Scope remaining unchanged</li>
+                <li>No force majeure events</li>
+            </ul>
+
+            <h2>4. Client Responsibilities</h2>
+
+            <p>
+                To ensure successful project delivery, clients agree to:
+            </p>
+            <ul>
+                <li>Provide timely feedback and approvals at designated project milestones</li>
+                <li>Supply necessary content, materials, and information as requested</li>
+                <li>Provide access to required systems, accounts, or platforms</li>
+                <li>Designate a primary point of contact for project communication</li>
+                <li>Make timely payments according to the agreed schedule</li>
+                <li>Ensure all provided materials do not infringe on third-party rights</li>
+            </ul>
+
+            <h2>5. Payment Terms</h2>
+
+            <h3>5.1 Pricing</h3>
+            <p>
+                Project pricing is outlined in individual proposals. All prices are in Swiss Francs (CHF) or US Dollars (USD) as specified, and exclude applicable taxes unless stated otherwise.
+            </p>
+
+            <h3>5.2 Payment Schedule</h3>
+            <p>
+                Payment terms vary by project size and typically include:
+            </p>
+            <ul>
+                <li><strong>Small Projects (under $2,000):</strong> 50% upfront, 50% upon completion</li>
+                <li><strong>Medium Projects ($2,000-$10,000):</strong> 40% upfront, 30% at midpoint, 30% upon completion</li>
+                <li><strong>Large Projects (over $10,000):</strong> Milestone-based payments as outlined in proposal</li>
+                <li><strong>Retainer Services:</strong> Monthly payment in advance</li>
+            </ul>
+
+            <h3>5.3 Late Payments</h3>
+            <p>
+                Invoices are due within 14 days of issuance unless otherwise specified. Late payments may result in:
+            </p>
+            <ul>
+                <li>Suspension of work until payment is received</li>
+                <li>Late fees of 1.5% per month (or maximum allowed by law)</li>
+                <li>Withholding of deliverables until payment is complete</li>
+            </ul>
+
+            <h3>5.4 Refunds</h3>
+            <p>
+                Due to the custom nature of our services, refunds are generally not available once work has commenced. Refund eligibility will be assessed on a case-by-case basis for:
+            </p>
+            <ul>
+                <li>Projects cancelled before work begins (full refund minus administrative fee)</li>
+                <li>Failure to deliver agreed services (partial refund for undelivered work)</li>
+            </ul>
+
+            <h2>6. Intellectual Property Rights</h2>
+
+            <h3>6.1 Client Ownership</h3>
+            <p>
+                Upon full payment, clients receive complete ownership of:
+            </p>
+            <ul>
+                <li>Custom code and software developed for the project</li>
+                <li>Original designs and graphics created for the project</li>
+                <li>Project documentation and deliverables</li>
+            </ul>
+
+            <h3>6.2 Pre-Existing Materials</h3>
+            <p>
+                We retain ownership of:
+            </p>
+            <ul>
+                <li>Pre-existing code libraries, frameworks, and tools</li>
+                <li>Proprietary methodologies and processes</li>
+                <li>General knowledge and techniques</li>
+            </ul>
+
+            <h3>6.3 Third-Party Components</h3>
+            <p>
+                Projects may incorporate third-party components (libraries, plugins, APIs, fonts, stock images) governed by their respective licenses. Clients are responsible for compliance with these licenses.
+            </p>
+
+            <h3>6.4 Portfolio Rights</h3>
+            <p>
+                Unless explicitly agreed otherwise, we reserve the right to:
+            </p>
+            <ul>
+                <li>Display completed work in our portfolio</li>
+                <li>Use project as a case study (with client approval for sensitive details)</li>
+                <li>Reference the client relationship in marketing materials</li>
+            </ul>
+
+            <h2>7. Confidentiality</h2>
+
+            <p>
+                Both parties agree to maintain confidentiality of proprietary information shared during the course of the project. This includes:
+            </p>
+            <ul>
+                <li>Business strategies and plans</li>
+                <li>Technical specifications and implementations</li>
+                <li>Customer data and business information</li>
+                <li>Unpublished creative work</li>
+            </ul>
+
+            <p>
+                Confidentiality obligations survive project completion and continue indefinitely unless information becomes publicly available through no fault of the receiving party.
+            </p>
+
+            <h2>8. Warranties and Disclaimers</h2>
+
+            <h3>8.1 Service Warranty</h3>
+            <p>
+                We warrant that services will be performed with professional skill and care consistent with industry standards. For 30 days after project delivery, we will correct any defects or errors at no additional charge.
+            </p>
+
+            <h3>8.2 Disclaimer of Warranties</h3>
+            <p>
+                Except as expressly stated above, services are provided "as is" without warranties of any kind, either express or implied, including but not limited to:
+            </p>
+            <ul>
+                <li>Warranties of merchantability or fitness for a particular purpose</li>
+                <li>Guarantees of specific business results or ROI</li>
+                <li>Warranties regarding third-party components or services</li>
+            </ul>
+
+            <h3>8.3 Results Disclaimer</h3>
+            <p>
+                While we strive for excellence, we cannot guarantee specific business outcomes such as:
+            </p>
+            <ul>
+                <li>Website traffic levels or conversion rates</li>
+                <li>Search engine rankings</li>
+                <li>Social media engagement or follower growth</li>
+                <li>Sales or revenue increases</li>
+            </ul>
+
+            <h2>9. Limitation of Liability</h2>
+
+            <p>
+                To the maximum extent permitted by law:
+            </p>
+            <ul>
+                <li>Our total liability for any claims arising from services shall not exceed the total amount paid by the client for the specific project or service</li>
+                <li>We shall not be liable for any indirect, incidental, special, consequential, or punitive damages</li>
+                <li>We shall not be liable for damages resulting from client's use or inability to use deliverables</li>
+                <li>We shall not be liable for losses due to third-party services or components</li>
+            </ul>
+
+            <h2>10. Termination</h2>
+
+            <h3>10.1 Termination by Client</h3>
+            <p>
+                Clients may terminate projects with written notice. Upon termination:
+            </p>
+            <ul>
+                <li>Client is responsible for payment of all work completed to date</li>
+                <li>Client receives deliverables for completed project phases</li>
+                <li>Upfront deposits are non-refundable</li>
+            </ul>
+
+            <h3>10.2 Termination by JAFF STUDIO</h3>
+            <p>
+                We may terminate service agreements if:
+            </p>
+            <ul>
+                <li>Client fails to make required payments</li>
+                <li>Client fails to provide necessary materials or feedback</li>
+                <li>Client breaches these Terms</li>
+                <li>Continued engagement becomes impractical</li>
+            </ul>
+
+            <h2>11. Indemnification</h2>
+
+            <p>
+                Client agrees to indemnify and hold JAFF STUDIO harmless from any claims, damages, or expenses arising from:
+            </p>
+            <ul>
+                <li>Client's breach of these Terms</li>
+                <li>Content or materials provided by client</li>
+                <li>Client's use of deliverables</li>
+                <li>Infringement of third-party rights by client-provided materials</li>
+            </ul>
+
+            <h2>12. Force Majeure</h2>
+
+            <p>
+                Neither party shall be liable for failure to perform obligations due to circumstances beyond reasonable control, including but not limited to natural disasters, war, terrorism, labor disputes, or government actions.
+            </p>
+
+            <h2>13. Governing Law and Dispute Resolution</h2>
+
+            <h3>13.1 Governing Law</h3>
+            <p>
+                These Terms shall be governed by and construed in accordance with Swiss law.
+            </p>
+
+            <h3>13.2 Dispute Resolution</h3>
+            <p>
+                In the event of disputes:
+            </p>
+            <ul>
+                <li><strong>Step 1:</strong> Parties agree to first attempt resolution through good-faith negotiation</li>
+                <li><strong>Step 2:</strong> If unresolved, parties may pursue mediation</li>
+                <li><strong>Step 3:</strong> If mediation fails, disputes shall be resolved through binding arbitration in Switzerland</li>
+            </ul>
+
+            <h2>14. General Provisions</h2>
+
+            <h3>14.1 Entire Agreement</h3>
+            <p>
+                These Terms, together with any project-specific agreements, constitute the entire agreement between parties and supersede all prior communications and proposals.
+            </p>
+
+            <h3>14.2 Severability</h3>
+            <p>
+                If any provision of these Terms is found to be unenforceable, the remaining provisions shall remain in full force and effect.
+            </p>
+
+            <h3>14.3 No Waiver</h3>
+            <p>
+                Failure to enforce any provision of these Terms shall not constitute a waiver of that provision or any other provision.
+            </p>
+
+            <h3>14.4 Assignment</h3>
+            <p>
+                Clients may not assign rights or obligations under these Terms without our written consent. We may assign or subcontract work as necessary to fulfill obligations.
+            </p>
+
+            <h2>15. Contact Information</h2>
+
+            <p>
+                For questions about these Terms or our services, please contact us:
+            </p>
+
+            <div class="contact-box">
+                <p><strong>JAFF STUDIO</strong></p>
+                <p>Email: <a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a></p>
+                <p>Phone: <a href="tel:+41779075945">+41 77 907 59 45</a></p>
+                <p>WhatsApp: <a href="https://wa.me/41779075945" target="_blank">+41 77 907 59 45</a></p>
+            </div>
+
+            <h2>16. Acceptance</h2>
+
+            <p>
+                By using our services or signing a project proposal, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.
+            </p>
+
+            <div style="margin-top: 60px; padding-top: 40px; border-top: 1px solid rgba(255, 255, 255, 0.1); text-align: center;">
+                <p><a href="/" class="btn-secondary">Return to Homepage</a></p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <h3 style="font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff;">JAFF STUDIO</h3>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 30px;">Elite AI-Powered Creative Agency</p>
+
+            <!-- Quick Links -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/blog/">Blog</a>
+            </div>
+
+            <!-- Social Media -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="https://www.instagram.com/jaffstudio" target="_blank">Instagram</a>
+                <a href="https://twitter.com/jaffstudio" target="_blank">Twitter</a>
+            </div>
+
+            <!-- Legal -->
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-top: 30px;">
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; font-size: 0.9rem;">
+                    <a href="/legal/privacy-policy.html">Privacy Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/terms-of-service.html">Terms of Service</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/imprint.html">Imprint</a>
+                </div>
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">&copy; 2025 JAFF STUDIO. All rights reserved.</p>
+                <p style="color: rgba(255,255,255,0.4); font-size: 0.85rem; margin-top: 10px;">Swiss-based AI Agency | Compliant with nFADP</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">↑</button>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/41779075945" target="_blank" class="whatsapp-widget">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="/assets/js/three-background.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

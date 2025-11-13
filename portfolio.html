@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYHRGP9M67"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-QYHRGP9M67');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>Portfolio - JAFF STUDIO | Real Results & Case Studies</title>
+    <meta name="description" content="See how JAFF STUDIO delivers real results: 73% reduction in support tickets, $180K revenue in 6 months, 91% call automation. Swiss quality at Kurdistan prices.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        /* Page Hero */
+        .page-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 150px 20px 80px;
+        }
+
+        .page-hero h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+
+        .page-hero p {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Case Study Cards */
+        .case-studies-grid {
+            display: grid;
+            gap: 100px;
+            margin-top: 100px;
+        }
+
+        .case-study {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 60px;
+            transition: all 0.5s;
+        }
+
+        .case-study:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 30px 80px rgba(255, 255, 255, 0.15);
+        }
+
+        .case-study-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .case-study-category {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.6);
+            font-weight: 600;
+        }
+
+        .case-study-icon {
+            font-size: 4rem;
+            opacity: 0.9;
+        }
+
+        .case-study-title {
+            font-size: 2.8rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .case-study-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .case-study-section {
+            margin-bottom: 40px;
+        }
+
+        .case-study-section h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 15px;
+        }
+
+        .case-study-section p,
+        .case-study-section ul {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .case-study-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .case-study-section li {
+            padding: 12px 0 12px 30px;
+            position: relative;
+        }
+
+        .case-study-section li:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        /* Results Grid */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .result-item {
+            text-align: center;
+        }
+
+        .result-number {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            color: #fff;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+
+        .result-label {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Tech Stack */
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .tech-tag {
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.8);
+            letter-spacing: 1px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            padding: 80px 60px;
+            text-align: center;
+            margin: 100px auto;
+            max-width: 1000px;
+        }
+
+        .cta-section h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 900;
+            margin-bottom: 30px;
+            color: #fff;
+            letter-spacing: -1px;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .page-hero {
+                min-height: 50vh;
+                padding: 120px 20px 60px;
+            }
+
+            .page-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .page-hero p {
+                font-size: 1.1rem;
+            }
+
+            .case-study {
+                padding: 40px 25px;
+            }
+
+            .case-study-title {
+                font-size: 2rem;
+            }
+
+            .case-study-subtitle {
+                font-size: 1rem;
+            }
+
+            .results-grid {
+                grid-template-columns: repeat(2, 1fr);
+                padding: 25px;
+                gap: 20px;
+            }
+
+            .result-number {
+                font-size: 2rem;
+            }
+
+            .case-study-header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .cta-section {
+                padding: 50px 30px;
+                margin: 60px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Gradient Overlay -->
+    <div class="gradient-overlay"></div>
+
+    <!-- Floating Orbs -->
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <!-- Content Layer -->
+    <div class="content-layer">
+        <!-- Navigation -->
+        <nav>
+            <a href="/" style="text-decoration: none;">
+                <div class="logo" data-i18n="logo">JAFFSTUDIO</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/" data-i18n="nav.home">HOME</a></li>
+                <li><a href="/about.html" data-i18n="nav.about">ABOUT</a></li>
+                <li><a href="/services.html" data-i18n="nav.services">SERVICES</a></li>
+                <li><a href="/portfolio.html" data-i18n="nav.portfolio">PORTFOLIO</a></li>
+                <li><a href="/pricing.html" data-i18n="nav.pricing">PRICING</a></li>
+                <li><a href="/contact.html" data-i18n="nav.contact">CONTACT</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="language-switcher-custom">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <a class="nav-cta" href="/contact.html" data-i18n="nav.cta">LET'S TALK</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a class="mobile-menu-link" href="/" data-i18n="nav.home">HOME</a></li>
+                <li><a class="mobile-menu-link" href="/about.html" data-i18n="nav.about">ABOUT</a></li>
+                <li><a class="mobile-menu-link" href="/services.html" data-i18n="nav.services">SERVICES</a></li>
+                <li><a class="mobile-menu-link" href="/portfolio.html" data-i18n="nav.portfolio">PORTFOLIO</a></li>
+                <li><a class="mobile-menu-link" href="/pricing.html" data-i18n="nav.pricing">PRICING</a></li>
+                <li><a class="mobile-menu-link" href="/contact.html" data-i18n="nav.contact">CONTACT</a></li>
+            </ul>
+            <a class="mobile-menu-cta mobile-menu-link" href="/contact.html" data-i18n="nav.cta">LET'S TALK</a>
+        </div>
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div>
+                <h1>Success Stories</h1>
+                <p>Real results from real clients. See how we've transformed businesses with AI automation, web development, and performance marketing.</p>
+            </div>
+        </section>
+
+        <!-- Case Studies -->
+        <section>
+            <p class="section-eyebrow" style="color: #666;">PROVEN RESULTS</p>
+            <h2 class="section-title">Case Studies That Speak for Themselves</h2>
+            <p class="section-subtitle">
+                Every project we take on is driven by one goal: delivering measurable business results. Here's how we've helped our clients succeed.
+            </p>
+
+            <div class="case-studies-grid">
+                <!-- Case Study 1: AI Chatbot -->
+                <div class="case-study">
+                    <div class="case-study-header">
+                        <div>
+                            <p class="case-study-category">AI AUTOMATION</p>
+                        </div>
+                        <div class="case-study-icon">🤖</div>
+                    </div>
+
+                    <h2 class="case-study-title">73% Reduction in Support Tickets</h2>
+                    <p class="case-study-subtitle">
+                        Mid-size e-commerce company transforms customer service with custom AI chatbot implementation
+                    </p>
+
+                    <div class="case-study-section">
+                        <h3>THE CHALLENGE</h3>
+                        <p>
+                            A growing e-commerce business was drowning in customer support requests. Their small team was handling 500+ tickets per week,
+                            leading to slow response times (24-48 hours), frustrated customers, and burned-out staff. They needed a solution that could
+                            provide instant support without hiring a full team.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>THE SOLUTION</h3>
+                        <p>
+                            We implemented a custom AI chatbot trained on their entire product catalog, FAQs, and past support conversations.
+                            The bot was deployed on their website, handling common questions about shipping, returns, product specifications,
+                            order status, and more.
+                        </p>
+                        <ul>
+                            <li>24/7 instant response capability</li>
+                            <li>Integrated with their order management system</li>
+                            <li>Natural language understanding for complex queries</li>
+                            <li>Seamless handoff to human agents when needed</li>
+                            <li>Multilingual support (English, German, French)</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>THE RESULTS</h3>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">73%</div>
+                                <p class="result-label">Ticket Reduction</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">24/7</div>
+                                <p class="result-label">Coverage</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">35%</div>
+                                <p class="result-label">Conversion Increase</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">4 Mo</div>
+                                <p class="result-label">ROI Timeline</p>
+                            </div>
+                        </div>
+                        <p>
+                            Customer satisfaction scores improved by 42%, and the support team could focus on complex issues that truly needed human expertise.
+                            The chatbot handled 1,200+ conversations per month with 89% resolution rate. ROI was achieved in just 4 months.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>TECHNOLOGIES USED</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">OpenAI GPT-4</span>
+                            <span class="tech-tag">Custom Training</span>
+                            <span class="tech-tag">REST API Integration</span>
+                            <span class="tech-tag">Multi-language NLP</span>
+                            <span class="tech-tag">Real-time Chat</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <a href="/contact.html" class="btn-primary">Get Your AI Chatbot</a>
+                    </div>
+                </div>
+
+                <!-- Case Study 2: E-commerce + Social Media -->
+                <div class="case-study">
+                    <div class="case-study-header">
+                        <div>
+                            <p class="case-study-category">E-COMMERCE + SOCIAL MEDIA</p>
+                        </div>
+                        <div class="case-study-icon">🛒</div>
+                    </div>
+
+                    <h2 class="case-study-title">$180K Revenue in First 6 Months</h2>
+                    <p class="case-study-subtitle">
+                        Local food business scales online with e-commerce platform and strategic social media management
+                    </p>
+
+                    <div class="case-study-section">
+                        <h3>THE CHALLENGE</h3>
+                        <p>
+                            A successful local food business wanted to expand beyond their physical location. They had no online presence,
+                            minimal social media following (200 followers), and no e-commerce infrastructure. They needed a complete digital
+                            transformation to reach customers beyond their immediate area.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>THE SOLUTION</h3>
+                        <p>
+                            We delivered a comprehensive digital solution combining a custom e-commerce website with strategic social media management:
+                        </p>
+                        <ul>
+                            <li>Custom e-commerce platform with payment processing and inventory management</li>
+                            <li>Professional product photography and styling</li>
+                            <li>Instagram-first content strategy with daily posts and stories</li>
+                            <li>Paid advertising campaigns on Instagram and Facebook</li>
+                            <li>Email marketing automation for abandoned carts and promotions</li>
+                            <li>Local SEO optimization for regional discovery</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>THE RESULTS</h3>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">$180K</div>
+                                <p class="result-label">Revenue (6 Months)</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">12.5K</div>
+                                <p class="result-label">Instagram Followers</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">4.2x</div>
+                                <p class="result-label">ROAS on Ads</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">62%</div>
+                                <p class="result-label">Repeat Customers</p>
+                            </div>
+                        </div>
+                        <p>
+                            The business grew from zero online presence to a thriving digital operation. Instagram followers grew from 200 to 12,500
+                            with 8% average engagement rate. Paid campaigns delivered 4.2x ROAS. Monthly online revenue reached $35K by month 6,
+                            with 62% repeat customer rate. The business now ships nationwide and is planning expansion.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>TECHNOLOGIES USED</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Custom CMS</span>
+                            <span class="tech-tag">Stripe Integration</span>
+                            <span class="tech-tag">Inventory System</span>
+                            <span class="tech-tag">Instagram API</span>
+                            <span class="tech-tag">Email Automation</span>
+                            <span class="tech-tag">Analytics</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <a href="/contact.html" class="btn-primary">Start Your E-commerce Store</a>
+                    </div>
+                </div>
+
+                <!-- Case Study 3: Voice Agent -->
+                <div class="case-study">
+                    <div class="case-study-header">
+                        <div>
+                            <p class="case-study-category">VOICE AI AUTOMATION</p>
+                        </div>
+                        <div class="case-study-icon">📞</div>
+                    </div>
+
+                    <h2 class="case-study-title">91% of Calls Answered Automatically</h2>
+                    <p class="case-study-subtitle">
+                        Service business deploys AI voice agent to handle appointment bookings and customer inquiries
+                    </p>
+
+                    <div class="case-study-section">
+                        <h3>THE CHALLENGE</h3>
+                        <p>
+                            A growing service business (HVAC) was missing 30-40% of incoming calls because their small team was out on jobs.
+                            Every missed call meant lost revenue, and hiring a full-time receptionist wasn't cost-effective. They needed phone
+                            coverage without adding headcount.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>THE SOLUTION</h3>
+                        <p>
+                            We implemented a custom AI voice agent that answers calls, handles common questions, books appointments,
+                            and routes urgent matters to the team:
+                        </p>
+                        <ul>
+                            <li>Natural-sounding voice with local accent</li>
+                            <li>Integration with scheduling system for real-time availability</li>
+                            <li>Knowledge base of services, pricing, and service areas</li>
+                            <li>Emergency call routing to on-call technicians</li>
+                            <li>Automatic follow-up SMS confirmations</li>
+                            <li>CRM integration for customer history</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>THE RESULTS</h3>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-number">91%</div>
+                                <p class="result-label">Calls Handled</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">24/7</div>
+                                <p class="result-label">Availability</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">$8K+</div>
+                                <p class="result-label">Monthly Savings</p>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-number">67%</div>
+                                <p class="result-label">More Bookings</p>
+                            </div>
+                        </div>
+                        <p>
+                            The AI voice agent answered 91% of calls without human intervention, booking appointments, answering questions about
+                            services and pricing, and providing availability information. After-hours and weekend calls (previously lost)
+                            generated an additional $12K monthly revenue. Customer satisfaction improved with instant answers and 24/7 availability.
+                            The business saved $8K+ monthly compared to hiring receptionist staff.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h3>TECHNOLOGIES USED</h3>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Voice AI</span>
+                            <span class="tech-tag">Natural Language</span>
+                            <span class="tech-tag">Calendar Integration</span>
+                            <span class="tech-tag">SMS Automation</span>
+                            <span class="tech-tag">CRM Sync</span>
+                            <span class="tech-tag">Call Routing</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <a href="/contact.html" class="btn-primary">Get Your Voice Agent</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section>
+            <div class="cta-section">
+                <h2>Ready for Results Like These?</h2>
+                <p>
+                    These aren't theoretical case studies—these are real businesses getting real results with JAFF STUDIO.
+                    Book a free consultation and let's discuss how we can transform your business.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="/contact.html" class="btn-primary">Book Free Consultation</a>
+                    <a href="/pricing.html" class="btn-secondary">View Pricing</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h3 style="font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff;">JAFF STUDIO</h3>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 30px;">Elite AI-Powered Creative Agency</p>
+
+            <!-- Quick Links -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/blog/">Blog</a>
+            </div>
+
+            <!-- Social Media -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="https://www.instagram.com/jaffstudio" target="_blank">Instagram</a>
+                <a href="https://twitter.com/jaffstudio" target="_blank">Twitter</a>
+            </div>
+
+            <!-- Legal -->
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-top: 30px;">
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; font-size: 0.9rem;">
+                    <a href="/legal/privacy-policy.html">Privacy Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/terms-of-service.html">Terms of Service</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/cookie-policy.html">Cookie Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/imprint.html">Imprint</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/ai-disclaimer.html">AI Disclaimer</a>
+                </div>
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">&copy; 2025 JAFF STUDIO. All rights reserved.</p>
+                <p style="color: rgba(255,255,255,0.4); font-size: 0.85rem; margin-top: 10px;">Swiss-based AI Agency | Compliant with nFADP</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">↑</button>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/41779075945" target="_blank" class="whatsapp-widget">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="/assets/js/three-background.js"></script>
+    <script src="/assets/js/translations.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

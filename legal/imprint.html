@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYHRGP9M67"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-QYHRGP9M67');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>Imprint - JAFF STUDIO | Legal Information</title>
+    <meta name="description" content="JAFF STUDIO Imprint. Legal information, company details, and contact information as required by Swiss law.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        .legal-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 150px 20px 80px;
+        }
+
+        .legal-page h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .last-updated {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+            margin-bottom: 50px;
+        }
+
+        .legal-page h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            margin: 50px 0 20px;
+            letter-spacing: -1px;
+        }
+
+        .legal-page h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 30px 0 15px;
+        }
+
+        .legal-page p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 20px;
+        }
+
+        .legal-page ul {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+
+        .legal-page li {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 10px;
+        }
+
+        .legal-page strong {
+            color: #fff;
+        }
+
+        .legal-page a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        .legal-page a:hover {
+            opacity: 0.7;
+        }
+
+        .info-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .info-box p {
+            margin-bottom: 15px;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .legal-page h1 {
+                font-size: 2rem;
+            }
+
+            .legal-page h2 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Gradient Overlay -->
+    <div class="gradient-overlay"></div>
+
+    <!-- Floating Orbs -->
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <!-- Content Layer -->
+    <div class="content-layer">
+        <!-- Navigation -->
+        <nav>
+            <a href="/" style="text-decoration: none;">
+                <div class="logo">JAFFSTUDIO</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/">HOME</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/services.html">SERVICES</a></li>
+                <li><a href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a href="/pricing.html">PRICING</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="language-switcher-custom">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <a class="nav-cta" href="/contact.html">LET'S TALK</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a class="mobile-menu-link" href="/">HOME</a></li>
+                <li><a class="mobile-menu-link" href="/about.html">ABOUT</a></li>
+                <li><a class="mobile-menu-link" href="/services.html">SERVICES</a></li>
+                <li><a class="mobile-menu-link" href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a class="mobile-menu-link" href="/pricing.html">PRICING</a></li>
+                <li><a class="mobile-menu-link" href="/contact.html">CONTACT</a></li>
+            </ul>
+            <a class="mobile-menu-cta mobile-menu-link" href="/contact.html">LET'S TALK</a>
+        </div>
+
+        <!-- Legal Content -->
+        <div class="legal-page">
+            <h1>Imprint</h1>
+            <p class="last-updated">Impressum | Legal Notice</p>
+
+            <p>
+                This imprint provides legally required information about JAFF STUDIO as mandated by Swiss law and European regulations for transparency and consumer protection.
+            </p>
+
+            <h2>Company Information</h2>
+
+            <div class="info-box">
+                <p><strong>Company Name:</strong><br>JAFF STUDIO</p>
+                <p><strong>Legal Form:</strong><br>Sole Proprietorship</p>
+                <p><strong>Owner & Founder:</strong><br>Jaff Ahmed</p>
+                <p><strong>Business Type:</strong><br>Digital Agency - AI Automation, Web Development & Digital Marketing</p>
+            </div>
+
+            <h2>Contact Information</h2>
+
+            <div class="info-box">
+                <p><strong>Email (General Inquiries):</strong><br>
+                <a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a></p>
+
+                <p><strong>Email (Support):</strong><br>
+                <a href="mailto:support@jaffstudio.com">support@jaffstudio.com</a></p>
+
+                <p><strong>Email (Privacy & Data Protection):</strong><br>
+                <a href="mailto:privacy@jaffstudio.com">privacy@jaffstudio.com</a></p>
+
+                <p><strong>Phone:</strong><br>
+                <a href="tel:+41779075945">+41 77 907 59 45</a></p>
+
+                <p><strong>WhatsApp:</strong><br>
+                <a href="https://wa.me/41779075945" target="_blank">+41 77 907 59 45</a></p>
+
+                <p><strong>Website:</strong><br>
+                <a href="https://jaffstudio.com" target="_blank">www.jaffstudio.com</a></p>
+            </div>
+
+            <h2>Business Registration</h2>
+
+            <div class="info-box">
+                <p><strong>Country of Registration:</strong><br>Switzerland</p>
+                <p><strong>VAT Registration:</strong><br>Subject to Swiss VAT regulations</p>
+                <p><strong>VAT Number:</strong><br>Available upon request for invoicing purposes</p>
+            </div>
+
+            <h2>Responsible for Content</h2>
+
+            <p>
+                The person responsible for the content of this website pursuant to Swiss and European press laws:
+            </p>
+
+            <div class="info-box">
+                <p><strong>Content Responsibility:</strong><br>Jaff Ahmed</p>
+                <p><strong>Position:</strong><br>Founder & CEO</p>
+                <p><strong>Email:</strong><br><a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a></p>
+            </div>
+
+            <h2>Professional Indemnity Insurance</h2>
+
+            <p>
+                JAFF STUDIO maintains appropriate professional indemnity insurance coverage for the services provided. Details available upon request.
+            </p>
+
+            <h2>Services Offered</h2>
+
+            <p>
+                JAFF STUDIO provides the following professional services:
+            </p>
+            <ul>
+                <li>AI Automation & Chatbot Development</li>
+                <li>Website Design & Development</li>
+                <li>E-Commerce Solutions</li>
+                <li>Social Media Management & Marketing</li>
+                <li>Digital Strategy Consulting</li>
+                <li>SEO & Performance Marketing</li>
+                <li>Brand Development & Design</li>
+            </ul>
+
+            <h2>Regulatory Information</h2>
+
+            <h3>Data Protection</h3>
+            <p>
+                JAFF STUDIO complies with:
+            </p>
+            <ul>
+                <li>Swiss Federal Act on Data Protection (nFADP)</li>
+                <li>European General Data Protection Regulation (GDPR)</li>
+            </ul>
+            <p>
+                For detailed information about how we handle your data, please see our <a href="/legal/privacy-policy.html">Privacy Policy</a>.
+            </p>
+
+            <h3>Consumer Protection</h3>
+            <p>
+                We adhere to Swiss consumer protection laws and European consumer rights directives. Our <a href="/legal/terms-of-service.html">Terms of Service</a> outline your rights as a client.
+            </p>
+
+            <h2>Dispute Resolution</h2>
+
+            <p>
+                For any disputes or complaints:
+            </p>
+            <ol>
+                <li>Please contact us directly at <a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a></li>
+                <li>We commit to responding within 48 business hours</li>
+                <li>We aim to resolve issues amicably through direct communication</li>
+            </ol>
+
+            <p>
+                For unresolved disputes, Swiss arbitration and mediation services are available as outlined in our Terms of Service.
+            </p>
+
+            <h2>Intellectual Property & Copyright</h2>
+
+            <p>
+                Unless otherwise stated:
+            </p>
+            <ul>
+                <li>All content on this website is owned by or licensed to JAFF STUDIO</li>
+                <li>Website design, text, graphics, and code are protected by copyright</li>
+                <li>JAFF STUDIO name and logo are trademarks of JAFF STUDIO</li>
+                <li>Unauthorized use or reproduction is prohibited</li>
+            </ul>
+
+            <p>
+                For licensing inquiries or permission requests, contact <a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a>.
+            </p>
+
+            <h2>Website Disclaimer</h2>
+
+            <h3>Content Accuracy</h3>
+            <p>
+                While we strive to keep information accurate and up-to-date, we make no warranties about the completeness, reliability, or accuracy of website content. Information is subject to change without notice.
+            </p>
+
+            <h3>External Links</h3>
+            <p>
+                This website may contain links to external websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of third-party sites.
+            </p>
+
+            <h3>Technical Availability</h3>
+            <p>
+                We aim to maintain website availability 24/7 but do not guarantee uninterrupted access. Technical maintenance, updates, or unforeseen issues may temporarily affect availability.
+            </p>
+
+            <h2>Technical Service Providers</h2>
+
+            <p>
+                This website uses services from the following providers:
+            </p>
+
+            <h3>Web Hosting</h3>
+            <p>
+                Our website is hosted with industry-standard providers ensuring data security and compliance with privacy regulations.
+            </p>
+
+            <h3>Analytics</h3>
+            <p>
+                We use Google Analytics to understand website usage and improve user experience. See our <a href="/legal/privacy-policy.html">Privacy Policy</a> for details on data collection and your opt-out options.
+            </p>
+
+            <h3>Content Delivery</h3>
+            <p>
+                Website assets and libraries may be delivered via third-party CDN services (Content Delivery Networks) to ensure fast, reliable access globally.
+            </p>
+
+            <h2>Social Media</h2>
+
+            <p>
+                Connect with JAFF STUDIO on social media:
+            </p>
+            <ul>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/jaffstudio" target="_blank">@jaffstudio</a></li>
+                <li><strong>Twitter/X:</strong> <a href="https://twitter.com/jaffstudio" target="_blank">@jaffstudio</a></li>
+            </ul>
+
+            <p>
+                Social media interactions are governed by the respective platform's terms of service and privacy policies in addition to our own policies.
+            </p>
+
+            <h2>Language & Translations</h2>
+
+            <p>
+                This website is available in multiple languages. In case of discrepancies between translations, the English version shall prevail for legal interpretation.
+            </p>
+
+            <h2>Accessibility</h2>
+
+            <p>
+                We are committed to making our website accessible to all users, including those with disabilities. If you encounter accessibility barriers, please contact us at <a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a>.
+            </p>
+
+            <h2>Sustainability & Responsibility</h2>
+
+            <p>
+                JAFF STUDIO is committed to:
+            </p>
+            <ul>
+                <li>Ethical business practices and transparency</li>
+                <li>Environmental responsibility through digital-first operations</li>
+                <li>Supporting client success through quality service delivery</li>
+                <li>Continuous learning and improvement</li>
+            </ul>
+
+            <h2>Questions or Concerns?</h2>
+
+            <p>
+                If you have questions about this imprint or any aspect of our business operations, please don't hesitate to reach out:
+            </p>
+
+            <div class="info-box">
+                <p><strong>General Contact:</strong><br>
+                Email: <a href="mailto:hello@jaffstudio.com">hello@jaffstudio.com</a><br>
+                Phone: <a href="tel:+41779075945">+41 77 907 59 45</a><br>
+                WhatsApp: <a href="https://wa.me/41779075945" target="_blank">+41 77 907 59 45</a></p>
+
+                <p><strong>Business Hours:</strong><br>
+                Monday - Friday: 9:00 - 18:00 CET<br>
+                Weekend: Email support available</p>
+
+                <p><strong>Response Time:</strong><br>
+                We aim to respond to all inquiries within 24-48 business hours.</p>
+            </div>
+
+            <h2>Legal Documents</h2>
+
+            <p>
+                For complete information about your rights and our obligations, please review:
+            </p>
+            <ul>
+                <li><a href="/legal/privacy-policy.html">Privacy Policy</a> - How we collect and protect your data</li>
+                <li><a href="/legal/terms-of-service.html">Terms of Service</a> - Agreement governing our services</li>
+            </ul>
+
+            <div style="margin-top: 60px; padding-top: 40px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p style="font-size: 0.95rem; color: rgba(255, 255, 255, 0.6);">
+                    <strong>Last Updated:</strong> November 13, 2025
+                </p>
+                <p style="margin-top: 20px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.6);">
+                    This imprint is provided in compliance with Swiss law and EU regulations regarding transparency and consumer information requirements.
+                </p>
+            </div>
+
+            <div style="margin-top: 60px; text-align: center;">
+                <p><a href="/" class="btn-secondary">Return to Homepage</a></p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <h3 style="font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff;">JAFF STUDIO</h3>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 30px;">Elite AI-Powered Creative Agency</p>
+
+            <!-- Quick Links -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/blog/">Blog</a>
+            </div>
+
+            <!-- Social Media -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="https://www.instagram.com/jaffstudio" target="_blank">Instagram</a>
+                <a href="https://twitter.com/jaffstudio" target="_blank">Twitter</a>
+            </div>
+
+            <!-- Legal -->
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-top: 30px;">
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; font-size: 0.9rem;">
+                    <a href="/legal/privacy-policy.html">Privacy Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/terms-of-service.html">Terms of Service</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/imprint.html">Imprint</a>
+                </div>
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">&copy; 2025 JAFF STUDIO. All rights reserved.</p>
+                <p style="color: rgba(255,255,255,0.4); font-size: 0.85rem; margin-top: 10px;">Swiss-based AI Agency | Compliant with nFADP</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">↑</button>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/41779075945" target="_blank" class="whatsapp-widget">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="/assets/js/three-background.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYHRGP9M67"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-QYHRGP9M67');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - JAFF STUDIO | Swiss Quality at Kurdistan Prices</title>
+    <meta name="description" content="Learn about JAFF STUDIO's unique approach: combining Swiss market expertise with Kurdistan-based development for premium quality at exceptional value.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        /* Page Hero */
+        .page-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 150px 20px 80px;
+        }
+
+        .page-hero h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+
+        .page-hero p {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Story Section */
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 80px;
+        }
+
+        .story-image {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            backdrop-filter: blur(20px);
+        }
+
+        .story-content h3 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 30px;
+            color: #fff;
+            letter-spacing: -1px;
+        }
+
+        .story-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+        }
+
+        /* Values Section */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin-top: 80px;
+        }
+
+        .value-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 50px 40px;
+            transition: all 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.1);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .value-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .value-description {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+            margin-top: 80px;
+        }
+
+        .team-member {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .team-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .team-name {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .team-role {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .team-bio {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        /* Advantage Section */
+        .advantage-box {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 60px 50px;
+            margin: 80px auto;
+            max-width: 900px;
+        }
+
+        .advantage-box h3 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 30px;
+            color: #fff;
+            text-align: center;
+        }
+
+        .comparison-table {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .comparison-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+        }
+
+        .comparison-card h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .comparison-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .comparison-card li {
+            padding: 10px 0;
+            color: rgba(255, 255, 255, 0.7);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .comparison-card li:before {
+            content: '✓';
+            color: #fff;
+            font-weight: 700;
+            margin-right: 10px;
+        }
+
+        @media (max-width: 1024px) {
+            .story-grid,
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-table {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-hero {
+                min-height: 50vh;
+                padding: 120px 20px 60px;
+            }
+
+            .page-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .page-hero p {
+                font-size: 1.1rem;
+            }
+
+            .story-content h3 {
+                font-size: 1.8rem;
+            }
+
+            .story-image {
+                height: 300px;
+                font-size: 5rem;
+            }
+
+            .advantage-box {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="canvas-3d"></canvas>
+    <div class="gradient-overlay"></div>
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <div class="content-layer">
+        <!-- Navigation -->
+        <nav>
+            <a href="/" style="text-decoration: none;">
+                <div class="logo">JAFFSTUDIO</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/">HOME</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/services.html">SERVICES</a></li>
+                <li><a href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a href="/pricing.html">PRICING</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="language-switcher-custom">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <a class="nav-cta" href="/contact.html">LET'S TALK</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a class="mobile-menu-link" href="/">HOME</a></li>
+                <li><a class="mobile-menu-link" href="/about.html">ABOUT</a></li>
+                <li><a class="mobile-menu-link" href="/services.html">SERVICES</a></li>
+                <li><a class="mobile-menu-link" href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a class="mobile-menu-link" href="/pricing.html">PRICING</a></li>
+                <li><a class="mobile-menu-link" href="/contact.html">CONTACT</a></li>
+            </ul>
+            <a class="mobile-menu-cta mobile-menu-link" href="/contact.html">LET'S TALK</a>
+        </div>
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div>
+                <h1>About JAFF STUDIO</h1>
+                <p>Swiss Quality Standards • Kurdistan Pricing • Global Impact</p>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section>
+            <div class="story-grid">
+                <div class="story-image">🚀</div>
+                <div class="story-content">
+                    <h3>Our Story</h3>
+                    <p>
+                        JAFF STUDIO was founded on a simple but powerful idea: businesses shouldn't have to choose between quality and affordability.
+                    </p>
+                    <p>
+                        Born from a partnership between Swiss entrepreneurship and Kurdistan-based technical talent, we've created a unique model that delivers Swiss-standard digital solutions at a fraction of traditional costs.
+                    </p>
+                    <p>
+                        Our co-founder brings deep Swiss market expertise and business acumen, while our Kurdistan-based development team—led by a computer science student with cutting-edge technical skills—delivers world-class execution.
+                    </p>
+                    <p>
+                        This isn't outsourcing. This is geographic arbitrage done right: combining the best of both worlds to create exceptional value for our clients.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="full-width full-width-white" style="margin-top: 100px;">
+            <p class="section-eyebrow">OUR MISSION</p>
+            <h2 class="section-title">Making Premium Digital Solutions Accessible</h2>
+            <p class="section-subtitle">
+                We believe every business deserves access to world-class AI automation, web development, and digital marketing—without breaking the bank.
+            </p>
+            <div style="max-width: 800px; margin: 60px auto; text-align: center;">
+                <p style="font-size: 1.2rem; line-height: 1.8; color: #333;">
+                    By leveraging geographic arbitrage and modern AI tools, we deliver Swiss-quality solutions at 60-75% lower costs than traditional Swiss agencies.
+                    Our clients get premium results, full code ownership, and transparent pricing—all while supporting talented developers in Kurdistan.
+                </p>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section>
+            <p class="section-eyebrow" style="color: #666;">WHAT WE STAND FOR</p>
+            <h2 class="section-title">Our Core Values</h2>
+            <p class="section-subtitle">
+                These principles guide every project we take on and every relationship we build
+            </p>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <span class="value-icon">⚡</span>
+                    <h3 class="value-title">Speed Without Compromise</h3>
+                    <p class="value-description">
+                        We move fast—5-7 day website delivery, 2-week AI implementations—but never sacrifice quality. Efficient processes, not corner-cutting.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-icon">💎</span>
+                    <h3 class="value-title">Quality First</h3>
+                    <p class="value-description">
+                        Swiss standards aren't negotiable. Every line of code, every design element, every campaign is built to last and perform.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-icon">🤝</span>
+                    <h3 class="value-title">Full Transparency</h3>
+                    <p class="value-description">
+                        No hidden fees, no vendor lock-in, no fine print. You own everything we create. Clear pricing, honest timelines, open communication.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-icon">🎯</span>
+                    <h3 class="value-title">Results-Focused</h3>
+                    <p class="value-description">
+                        Beautiful design is great. But what matters is ROI. We optimize for business outcomes: more leads, higher conversions, reduced costs.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="full-width full-width-white" style="margin-top: 100px;">
+            <p class="section-eyebrow">THE TEAM</p>
+            <h2 class="section-title">Who We Are</h2>
+            <p class="section-subtitle">
+                A Swiss-Kurdistan partnership bringing together market expertise and technical excellence
+            </p>
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-avatar">🇨🇭</div>
+                    <h3 class="team-name">Swiss Co-Founder</h3>
+                    <p class="team-role">Strategy & Client Relations</p>
+                    <p class="team-bio">
+                        Swiss entrepreneur with deep understanding of the Swiss market, business strategy, and client needs.
+                        Ensures every project meets Swiss quality standards and delivers real business value.
+                    </p>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-avatar">💻</div>
+                    <h3 class="team-name">Technical Lead</h3>
+                    <p class="team-role">Development & AI Integration</p>
+                    <p class="team-bio">
+                        Computer Science student and lead developer based in Kurdistan. Specializes in AI automation,
+                        web development, and modern tech stacks. Brings cutting-edge technical expertise to every project.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantage Section -->
+        <section>
+            <p class="section-eyebrow" style="color: #666;">WHY IT WORKS</p>
+            <h2 class="section-title">The Geographic Arbitrage Advantage</h2>
+            <p class="section-subtitle">
+                How we deliver Swiss quality at Kurdistan prices—explained simply
+            </p>
+
+            <div class="advantage-box">
+                <h3>The Best of Both Worlds</h3>
+                <p style="text-align: center; color: rgba(255, 255, 255, 0.7); margin-bottom: 40px;">
+                    Geographic arbitrage isn't about cutting corners—it's about smart economics.
+                    Living costs in Kurdistan are 60-75% lower than Switzerland, allowing us to offer premium services at exceptional value.
+                </p>
+
+                <div class="comparison-table">
+                    <div class="comparison-card">
+                        <h4>🇨🇭 What You Get</h4>
+                        <ul>
+                            <li>Swiss market expertise</li>
+                            <li>Quality standards</li>
+                            <li>Business strategy</li>
+                            <li>Professional communication</li>
+                            <li>Reliable project management</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card">
+                        <h4>💰 At Kurdistan Prices</h4>
+                        <ul>
+                            <li>60-75% cost savings</li>
+                            <li>No overhead bloat</li>
+                            <li>Efficient team structure</li>
+                            <li>Direct access to developers</li>
+                            <li>Exceptional value</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p style="text-align: center; margin-top: 40px; color: rgba(255, 255, 255, 0.8); font-size: 1.1rem;">
+                    Result: Premium work that would cost CHF 50,000+ at a Swiss agency, delivered for CHF 10,000-15,000.
+                    Same quality. Massive savings.
+                </p>
+            </div>
+        </section>
+
+        <!-- Credentials Section -->
+        <section class="full-width full-width-white">
+            <p class="section-eyebrow">CREDENTIALS</p>
+            <h2 class="section-title">Our Expertise</h2>
+            <div style="max-width: 900px; margin: 60px auto;">
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px;">
+                    <div style="text-align: center; padding: 30px;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🎓</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: #000;">Computer Science Education</h4>
+                        <p style="color: #666;">Current CS student with focus on AI, machine learning, and modern web technologies</p>
+                    </div>
+
+                    <div style="text-align: center; padding: 30px;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">💼</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: #000;">Swiss Business Expertise</h4>
+                        <p style="color: #666;">Deep understanding of Swiss market, business culture, and quality expectations</p>
+                    </div>
+
+                    <div style="text-align: center; padding: 30px;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🤖</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: #000;">AI & Automation</h4>
+                        <p style="color: #666;">Specialized in custom chatbots, voice agents, and business process automation</p>
+                    </div>
+
+                    <div style="text-align: center; padding: 30px;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🚀</div>
+                        <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: #000;">Proven Track Record</h4>
+                        <p style="color: #666;">50+ successful projects with measurable ROI and satisfied clients</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section>
+            <div class="cta-section">
+                <h2>Ready to Work With Us?</h2>
+                <p>
+                    Experience the JAFF STUDIO difference: Swiss quality, Kurdistan pricing, and results that matter.
+                    Book a free consultation to discuss your project.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="/contact.html" class="btn-primary">Book Free Consultation</a>
+                    <a href="/portfolio.html" class="btn-secondary">View Our Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h3 style="font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff;">JAFF STUDIO</h3>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 30px;">Elite AI-Powered Creative Agency</p>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/blog/">Blog</a>
+            </div>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="https://www.instagram.com/jaffstudio" target="_blank">Instagram</a>
+                <a href="https://twitter.com/jaffstudio" target="_blank">Twitter</a>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-top: 30px;">
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; font-size: 0.9rem;">
+                    <a href="/legal/privacy-policy.html">Privacy Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/terms-of-service.html">Terms of Service</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/imprint.html">Imprint</a>
+                </div>
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">&copy; 2025 JAFF STUDIO. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <button class="back-to-top">↑</button>
+    <a href="https://wa.me/41779075945" target="_blank" class="whatsapp-widget">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <script src="/assets/js/three-background.js"></script>
+    <script src="/assets/js/translations.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QYHRGP9M67"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-QYHRGP9M67');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>Custom AI Chatbots - CHF 4,997 | JAFF STUDIO | 24/7 Customer Service Automation</title>
+    <meta name="description" content="Transform customer service with AI chatbots. Starting at CHF 4,997, deployed in 2 weeks. Reduce support tickets by 60-80%, provide 24/7 multilingual support. Swiss quality at Kurdistan prices.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>J</text></svg>">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    <style>
+        /* Hero Section */
+        .hero-section {
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 150px 20px 80px;
+        }
+
+        .hero-section h1 {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            color: #fff;
+            line-height: 1.1;
+        }
+
+        .hero-section .price-highlight {
+            color: #fff;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+            padding: 5px 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 800px;
+            margin: 30px auto 40px;
+            line-height: 1.6;
+        }
+
+        .value-props {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .value-prop-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 20px 30px;
+            backdrop-filter: blur(10px);
+            font-weight: 600;
+            color: #fff;
+            font-size: 0.95rem;
+        }
+
+        /* Value Proposition Section */
+        .value-proposition-section {
+            padding: 100px 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            max-width: 1400px;
+            margin: 60px auto 0;
+        }
+
+        .value-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.1);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .value-card h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .value-card p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+
+        /* Use Cases Grid */
+        .use-cases-section {
+            padding: 100px 20px;
+        }
+
+        .use-cases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1400px;
+            margin: 60px auto 0;
+        }
+
+        .use-case-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 35px;
+            transition: all 0.3s;
+        }
+
+        .use-case-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.1);
+        }
+
+        .use-case-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .use-case-card h3 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .use-case-card p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        /* Features Grid */
+        .features-section {
+            padding: 100px 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1400px;
+            margin: 60px auto 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 35px 28px;
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 60px rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 18px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+
+        .feature-card p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* ROI Calculator */
+        .roi-section {
+            padding: 100px 20px;
+        }
+
+        .roi-calculator {
+            max-width: 1000px;
+            margin: 60px auto 0;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            padding: 60px 50px;
+        }
+
+        .roi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .roi-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .roi-number {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            color: #fff;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+
+        .roi-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .roi-description {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        /* Process Steps */
+        .process-section {
+            padding: 100px 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            margin: 60px auto 0;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #fff;
+            margin: 0 auto 25px;
+        }
+
+        .process-step h3 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .process-step p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        /* Case Study Box */
+        .case-study-section {
+            padding: 100px 20px;
+        }
+
+        .case-study-box {
+            max-width: 1000px;
+            margin: 60px auto 0;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            padding: 60px 50px;
+        }
+
+        .case-study-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .case-study-icon-large {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .case-study-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #fff;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .case-study-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        .case-study-results {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .result-item {
+            text-align: center;
+        }
+
+        .result-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            color: #fff;
+            margin-bottom: 8px;
+            line-height: 1;
+        }
+
+        .result-label {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Pricing Tiers */
+        .pricing-section {
+            padding: 100px 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .pricing-tiers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            max-width: 1400px;
+            margin: 60px auto 0;
+        }
+
+        .pricing-tier {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 50px 40px;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .pricing-tier:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 30px 80px rgba(255, 255, 255, 0.15);
+        }
+
+        .pricing-tier.popular {
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #fff;
+            color: #000;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .pricing-tier h3 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .pricing-tier .price {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: -2px;
+            margin: 20px 0;
+        }
+
+        .price-note {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 30px;
+        }
+
+        .pricing-features {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+
+        .pricing-features li {
+            padding: 12px 0 12px 30px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1rem;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4ade80;
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 100px 20px;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 60px auto 0;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .faq-question {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .faq-answer {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            padding: 100px 20px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .final-cta-box {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 900;
+            margin-bottom: 30px;
+            color: #fff;
+            letter-spacing: -1px;
+        }
+
+        .final-cta p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 120px 20px 60px;
+            }
+
+            .hero-section h1 {
+                font-size: 2.5rem;
+                letter-spacing: -1px;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .value-props {
+                flex-direction: column;
+            }
+
+            .roi-calculator,
+            .case-study-box,
+            .final-cta-box {
+                padding: 40px 25px;
+            }
+
+            .roi-number {
+                font-size: 2.2rem;
+            }
+
+            .case-study-title {
+                font-size: 1.8rem;
+            }
+
+            .pricing-tiers {
+                grid-template-columns: 1fr;
+            }
+
+            .case-study-results {
+                grid-template-columns: repeat(2, 1fr);
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Gradient Overlay -->
+    <div class="gradient-overlay"></div>
+
+    <!-- Floating Orbs -->
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <!-- Content Layer -->
+    <div class="content-layer">
+        <!-- Navigation -->
+        <nav>
+            <a href="/" style="text-decoration: none;">
+                <div class="logo">JAFFSTUDIO</div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="/">HOME</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/services.html">SERVICES</a></li>
+                <li><a href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a href="/pricing.html">PRICING</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="language-switcher-custom">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <a class="nav-cta" href="/contact.html">LET'S TALK</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a class="mobile-menu-link" href="/">HOME</a></li>
+                <li><a class="mobile-menu-link" href="/about.html">ABOUT</a></li>
+                <li><a class="mobile-menu-link" href="/services.html">SERVICES</a></li>
+                <li><a class="mobile-menu-link" href="/portfolio.html">PORTFOLIO</a></li>
+                <li><a class="mobile-menu-link" href="/pricing.html">PRICING</a></li>
+                <li><a class="mobile-menu-link" href="/contact.html">CONTACT</a></li>
+            </ul>
+            <a class="mobile-menu-cta mobile-menu-link" href="/contact.html">LET'S TALK</a>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <h1>
+                    Custom AI Chatbots<br>
+                    <span class="price-highlight">Starting at CHF 4,997</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Automate customer service 24/7 with intelligent AI chatbots. Reduce support tickets by 60-80%, increase conversions, and provide instant multilingual support. Deployed in just 2 weeks.
+                </p>
+                <div class="value-props">
+                    <div class="value-prop-item">🇨🇭 Swiss Quality Standards</div>
+                    <div class="value-prop-item">⚡ 2-Week Implementation</div>
+                    <div class="value-prop-item">🌍 Multilingual Support</div>
+                    <div class="value-prop-item">💰 ROI in 4-6 Months</div>
+                </div>
+                <div style="margin-top: 50px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="/contact.html" class="btn-primary">Book Free Consultation</a>
+                    <a href="#pricing" class="btn-secondary">View Pricing</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Proposition Section -->
+        <section class="value-proposition-section">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">WHY AI CHATBOTS</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">Transform Customer Service</h2>
+                <p class="section-subtitle" style="max-width: 800px; margin: 30px auto; font-size: 1.2rem;">
+                    Your customers expect instant answers 24/7. AI chatbots deliver immediate, accurate responses while reducing costs and increasing satisfaction.
+                </p>
+            </div>
+
+            <div class="value-grid">
+                <div class="value-card">
+                    <span class="value-icon">🕐</span>
+                    <h3>24/7 Availability</h3>
+                    <p>Never miss a customer inquiry. Your AI chatbot works around the clock, providing instant support even when your team is offline.</p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-icon">📉</span>
+                    <h3>60-80% Ticket Reduction</h3>
+                    <p>Automate responses to common questions, reducing support ticket volume by up to 80% and freeing your team for complex issues.</p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-icon">🌍</span>
+                    <h3>Multilingual Support</h3>
+                    <p>Serve customers in English, German, French, and other languages without hiring multilingual staff. Break language barriers effortlessly.</p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-icon">🔗</span>
+                    <h3>System Integration</h3>
+                    <p>Connect seamlessly with your CRM, order management, and other business systems for contextual, personalized responses.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases Section -->
+        <section class="use-cases-section">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">APPLICATIONS</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">What AI Chatbots Can Do</h2>
+                <p class="section-subtitle">Automate every aspect of customer interaction</p>
+            </div>
+
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <span class="use-case-icon">💬</span>
+                    <h3>Customer Service Automation</h3>
+                    <p>Handle FAQs, shipping inquiries, return policies, account questions, and technical support instantly without human intervention.</p>
+                </div>
+
+                <div class="use-case-card">
+                    <span class="use-case-icon">🎯</span>
+                    <h3>Lead Generation & Qualification</h3>
+                    <p>Engage website visitors, qualify leads based on criteria, collect contact information, and route hot leads to your sales team.</p>
+                </div>
+
+                <div class="use-case-card">
+                    <span class="use-case-icon">❓</span>
+                    <h3>FAQ Handling</h3>
+                    <p>Instantly answer common questions about your products, services, pricing, hours, and policies with conversational AI.</p>
+                </div>
+
+                <div class="use-case-card">
+                    <span class="use-case-icon">📅</span>
+                    <h3>Appointment Booking</h3>
+                    <p>Let customers book appointments, check availability, reschedule meetings, and receive confirmations automatically.</p>
+                </div>
+
+                <div class="use-case-card">
+                    <span class="use-case-icon">🛍️</span>
+                    <h3>Product Recommendations</h3>
+                    <p>Guide customers to the right products based on their needs, preferences, and budget with intelligent product suggestions.</p>
+                </div>
+
+                <div class="use-case-card">
+                    <span class="use-case-icon">📦</span>
+                    <h3>Order Tracking</h3>
+                    <p>Provide real-time order status updates, tracking information, delivery estimates, and shipment notifications automatically.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">WHAT'S INCLUDED</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">Comprehensive AI Chatbot Features</h2>
+                <p class="section-subtitle">Enterprise-grade technology at a fraction of the cost</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">🧠</span>
+                    <h3>Natural Language Processing</h3>
+                    <p>Advanced NLP understands context, intent, and nuance for human-like conversations that feel natural.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">📱</span>
+                    <h3>Multi-Platform Deployment</h3>
+                    <p>Deploy on your website, WhatsApp, Telegram, Facebook Messenger, and other platforms seamlessly.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🔗</span>
+                    <h3>CRM Integration</h3>
+                    <p>Connect with Salesforce, HubSpot, Zoho, and other CRMs to sync customer data and conversation history.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">📊</span>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Track conversations, resolution rates, customer satisfaction, common questions, and performance metrics.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">📚</span>
+                    <h3>Custom Training</h3>
+                    <p>Train the AI on your specific product catalog, FAQs, knowledge base, and past support conversations.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">👤</span>
+                    <h3>Human Agent Handoff</h3>
+                    <p>Seamlessly transfer complex queries to human agents with full conversation context and history.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🌐</span>
+                    <h3>Multilingual Support</h3>
+                    <p>Communicate fluently in English, German, French, Italian, Spanish, and 50+ other languages automatically.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🔒</span>
+                    <h3>Data Security & Privacy</h3>
+                    <p>Enterprise-grade security with data encryption, GDPR compliance, and Swiss data protection standards.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">⚙️</span>
+                    <h3>Custom Workflows</h3>
+                    <p>Build sophisticated conversation flows with conditional logic, API calls, and multi-step processes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🎨</span>
+                    <h3>Brand Customization</h3>
+                    <p>Fully customizable interface matching your brand colors, logo, tone of voice, and personality.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">📧</span>
+                    <h3>Email & SMS Notifications</h3>
+                    <p>Send follow-up emails, SMS confirmations, and notifications based on chatbot conversations.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🔄</span>
+                    <h3>Continuous Learning</h3>
+                    <p>AI improves over time by learning from conversations, feedback, and new training data you provide.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROI Calculator Section -->
+        <section class="roi-section">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">CALCULATE YOUR SAVINGS</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">ROI in 4-6 Months</h2>
+                <p class="section-subtitle">See how much you could save with AI automation</p>
+            </div>
+
+            <div class="roi-calculator">
+                <h3 style="font-size: 1.8rem; font-weight: 800; color: #fff; text-align: center; margin-bottom: 10px;">Typical Mid-Size Business</h3>
+                <p style="text-align: center; color: rgba(255, 255, 255, 0.7); margin-bottom: 30px;">Based on 500 support tickets per month</p>
+
+                <div class="roi-grid">
+                    <div class="roi-item">
+                        <div class="roi-number">CHF 8K+</div>
+                        <p class="roi-label">Monthly Savings</p>
+                    </div>
+                    <div class="roi-item">
+                        <div class="roi-number">400+</div>
+                        <p class="roi-label">Tickets Automated</p>
+                    </div>
+                    <div class="roi-item">
+                        <div class="roi-number">24/7</div>
+                        <p class="roi-label">Coverage</p>
+                    </div>
+                    <div class="roi-item">
+                        <div class="roi-number">4 Mo</div>
+                        <p class="roi-label">ROI Timeline</p>
+                    </div>
+                </div>
+
+                <div class="roi-description">
+                    <strong style="color: #fff;">Cost Breakdown:</strong><br>
+                    Traditional hiring: 2 full-time support agents at CHF 5,000/month each = CHF 10,000/month<br>
+                    AI Chatbot: CHF 1,500/month average (after initial investment) = CHF 8,500 monthly savings<br><br>
+                    <strong style="color: #fff;">Additional Benefits:</strong> Increased conversion rates (+15-35%), improved customer satisfaction (+40%), faster response times (instant vs 24-48 hours), and multilingual support at no extra cost.
+                </div>
+
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="/contact.html" class="btn-primary">Calculate Your ROI</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process-section">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">HOW IT WORKS</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">From Consultation to Deployment in 7 Steps</h2>
+                <p class="section-subtitle">A proven process that delivers results in 2 weeks</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Discovery Call</h3>
+                    <p>Free consultation to understand your business needs, customer questions, and automation goals.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Requirements Analysis</h3>
+                    <p>We analyze your support data, FAQs, and common customer interactions to design the optimal chatbot.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>AI Training</h3>
+                    <p>Train the AI on your product catalog, knowledge base, brand voice, and conversation patterns.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Integration Setup</h3>
+                    <p>Connect with your website, CRM, order management, and other business systems.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3>Testing & Refinement</h3>
+                    <p>Rigorous testing with real scenarios, edge cases, and conversation flows to ensure accuracy.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h3>Deployment</h3>
+                    <p>Go live on your chosen platforms (website, WhatsApp, etc.) with full monitoring and support.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">7</div>
+                    <h3>Optimization & Support</h3>
+                    <p>Ongoing monitoring, performance optimization, and continuous training based on real conversations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Study Section -->
+        <section class="case-study-section">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">PROVEN RESULTS</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">Real Success Story</h2>
+                <p class="section-subtitle">See how we transformed customer service for a growing e-commerce business</p>
+            </div>
+
+            <div class="case-study-box">
+                <div class="case-study-header">
+                    <div class="case-study-icon-large">🤖</div>
+                    <h3 class="case-study-title">73% Reduction in Support Tickets</h3>
+                    <p class="case-study-subtitle">
+                        Mid-size e-commerce company deployed custom AI chatbot to handle 500+ weekly support tickets, achieving 24/7 coverage and 35% conversion increase.
+                    </p>
+                </div>
+
+                <div style="margin: 30px 0;">
+                    <h4 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 2px;">The Challenge</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7); line-height: 1.8; font-size: 1.05rem;">
+                        A growing e-commerce business was handling 500+ support tickets per week with slow response times (24-48 hours), leading to frustrated customers and burned-out staff.
+                    </p>
+                </div>
+
+                <div class="case-study-results">
+                    <div class="result-item">
+                        <div class="result-number">73%</div>
+                        <p class="result-label">Ticket Reduction</p>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">24/7</div>
+                        <p class="result-label">Coverage</p>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">35%</div>
+                        <p class="result-label">Conversion Increase</p>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">4 Mo</div>
+                        <p class="result-label">ROI Timeline</p>
+                    </div>
+                </div>
+
+                <div style="margin: 30px 0;">
+                    <h4 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 2px;">The Results</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7); line-height: 1.8; font-size: 1.05rem;">
+                        Customer satisfaction scores improved by 42%. The chatbot handled 1,200+ conversations per month with 89% resolution rate. ROI achieved in just 4 months with multilingual support in English, German, and French.
+                    </p>
+                </div>
+
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="/portfolio.html" class="btn-primary">Read Full Case Study</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing-section" id="pricing">
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">TRANSPARENT PRICING</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">Choose Your AI Chatbot Package</h2>
+                <p class="section-subtitle">Swiss quality at Kurdistan prices - No hidden fees</p>
+            </div>
+
+            <div class="pricing-tiers">
+                <!-- Basic Tier -->
+                <div class="pricing-tier">
+                    <h3>Basic</h3>
+                    <div class="price">CHF 4,997</div>
+                    <p class="price-note">One-time setup + CHF 997/month</p>
+
+                    <ul class="pricing-features">
+                        <li>Single platform (Website or WhatsApp)</li>
+                        <li>Up to 1,000 conversations/month</li>
+                        <li>Basic NLP training</li>
+                        <li>FAQ automation</li>
+                        <li>Email integration</li>
+                        <li>Analytics dashboard</li>
+                        <li>2 languages included</li>
+                        <li>Human handoff capability</li>
+                        <li>Standard support</li>
+                        <li>2-week deployment</li>
+                    </ul>
+
+                    <div style="margin-top: 30px;">
+                        <a href="/contact.html" class="btn-secondary" style="width: 100%; text-align: center;">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Professional Tier (Popular) -->
+                <div class="pricing-tier popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Professional</h3>
+                    <div class="price">CHF 9,997</div>
+                    <p class="price-note">One-time setup + CHF 1,497/month</p>
+
+                    <ul class="pricing-features">
+                        <li>Multi-platform (Website + WhatsApp + 1 more)</li>
+                        <li>Up to 5,000 conversations/month</li>
+                        <li>Advanced NLP & custom training</li>
+                        <li>Full automation workflows</li>
+                        <li>CRM integration (Salesforce, HubSpot, etc.)</li>
+                        <li>Order system integration</li>
+                        <li>Advanced analytics & reporting</li>
+                        <li>5+ languages included</li>
+                        <li>Priority human handoff</li>
+                        <li>Custom branding & personality</li>
+                        <li>SMS notifications</li>
+                        <li>Priority support</li>
+                        <li>2-week deployment</li>
+                    </ul>
+
+                    <div style="margin-top: 30px;">
+                        <a href="/contact.html" class="btn-primary" style="width: 100%; text-align: center;">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Enterprise Tier -->
+                <div class="pricing-tier">
+                    <h3>Enterprise</h3>
+                    <div class="price" style="font-size: 2.5rem;">Custom</div>
+                    <p class="price-note">Tailored to your needs</p>
+
+                    <ul class="pricing-features">
+                        <li>Unlimited platforms</li>
+                        <li>Unlimited conversations</li>
+                        <li>Enterprise-grade AI training</li>
+                        <li>Complex workflow automation</li>
+                        <li>Custom API integrations</li>
+                        <li>Dedicated account manager</li>
+                        <li>White-label solution</li>
+                        <li>Unlimited languages</li>
+                        <li>Advanced security & compliance</li>
+                        <li>Custom reporting & analytics</li>
+                        <li>99.9% uptime SLA</li>
+                        <li>24/7 premium support</li>
+                        <li>Voice AI integration option</li>
+                        <li>Custom deployment timeline</li>
+                    </ul>
+
+                    <div style="margin-top: 30px;">
+                        <a href="/contact.html" class="btn-secondary" style="width: 100%; text-align: center;">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                <p style="color: rgba(255, 255, 255, 0.7); font-size: 1.05rem; line-height: 1.8;">
+                    All packages include: 2-week implementation, custom AI training on your data, full ownership of chatbot, analytics dashboard, and ongoing optimization. No vendor lock-in.
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div style="text-align: center; max-width: 900px; margin: 0 auto;">
+                <p class="section-eyebrow" style="color: #666;">FREQUENTLY ASKED</p>
+                <h2 class="section-title" style="font-size: 2.5rem;">AI Chatbot FAQs</h2>
+                <p class="section-subtitle">Common questions about our AI chatbot solutions</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3 class="faq-question">How long does it take to deploy an AI chatbot?</h3>
+                    <p class="faq-answer">From initial consultation to full deployment takes approximately 2 weeks. This includes requirements analysis, AI training, integration setup, testing, and going live. For enterprise solutions with complex integrations, timeline may be 3-4 weeks.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">What languages can the chatbot support?</h3>
+                    <p class="faq-answer">Our AI chatbots support 50+ languages including English, German, French, Italian, Spanish, Portuguese, and more. The Basic package includes 2 languages, Professional includes 5+, and Enterprise includes unlimited languages. The chatbot automatically detects the customer's language and responds accordingly.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">Can the chatbot integrate with my existing systems?</h3>
+                    <p class="faq-answer">Yes! We integrate with popular CRMs (Salesforce, HubSpot, Zoho), e-commerce platforms (Shopify, WooCommerce, Magento), helpdesk software (Zendesk, Freshdesk), and custom APIs. The Professional and Enterprise packages include full integration capabilities.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">How accurate are the chatbot responses?</h3>
+                    <p class="faq-answer">Our chatbots achieve 85-95% accuracy rates depending on the complexity of queries and quality of training data. We train the AI on your specific knowledge base, FAQs, and past conversations. The AI continuously learns and improves over time with ongoing optimization.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">What happens when the chatbot can't answer a question?</h3>
+                    <p class="faq-answer">The chatbot seamlessly hands off to a human agent when it encounters complex queries, sensitive issues, or questions outside its training. The human agent receives full conversation context. You can also configure specific triggers for automatic handoff.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">Do I own the chatbot or is it a subscription?</h3>
+                    <p class="faq-answer">You own the custom-trained AI model and conversation data. The monthly fee covers hosting, API usage, ongoing training, support, and platform access. There's no vendor lock-in - you can export your data and conversation history at any time.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">Is customer data secure and GDPR compliant?</h3>
+                    <p class="faq-answer">Absolutely. We implement enterprise-grade security with data encryption, secure API connections, and GDPR compliance. Data can be hosted in Switzerland or EU data centers. We follow Swiss data protection standards (nFADP) and can sign data processing agreements.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">Can I customize the chatbot's personality and tone?</h3>
+                    <p class="faq-answer">Yes! The chatbot can match your brand voice - whether professional, friendly, casual, or technical. You can customize greetings, responses, personality traits, and conversation style. The Professional and Enterprise packages include full personality customization.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">What's the difference between your chatbot and template solutions?</h3>
+                    <p class="faq-answer">Template chatbots use pre-built scripts and basic keyword matching. Our chatbots use advanced NLP and are custom-trained on YOUR specific data, products, and customer interactions. This results in more natural, accurate, and contextual conversations tailored to your business.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3 class="faq-question">How do I measure the chatbot's performance?</h3>
+                    <p class="faq-answer">All packages include an analytics dashboard showing: number of conversations, resolution rate, customer satisfaction scores, common questions, handoff rate, response accuracy, and conversation transcripts. Enterprise packages include custom reporting and deeper analytics integration.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <div class="final-cta-box">
+                <h2>Ready to Automate Customer Service?</h2>
+                <p>
+                    Join businesses that have reduced support costs by 60-80% while improving customer satisfaction. Book a free consultation and discover how an AI chatbot can transform your business.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="/contact.html" class="btn-primary">Book Free Consultation</a>
+                    <a href="/portfolio.html" class="btn-secondary">View Case Studies</a>
+                </div>
+                <p style="margin-top: 30px; color: rgba(255, 255, 255, 0.6); font-size: 0.95rem;">
+                    🇨🇭 Swiss Quality • ⚡ 2-Week Deployment • 💰 ROI in 4-6 Months
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h3 style="font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff;">JAFF STUDIO</h3>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 30px;">Elite AI-Powered Creative Agency</p>
+
+            <!-- Quick Links -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/contact.html">Contact</a>
+                <a href="/blog/">Blog</a>
+            </div>
+
+            <!-- Social Media -->
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px;">
+                <a href="https://www.instagram.com/jaffstudio" target="_blank">Instagram</a>
+                <a href="https://twitter.com/jaffstudio" target="_blank">Twitter</a>
+            </div>
+
+            <!-- Legal -->
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-top: 30px;">
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; font-size: 0.9rem;">
+                    <a href="/legal/privacy-policy.html">Privacy Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/terms-of-service.html">Terms of Service</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/cookie-policy.html">Cookie Policy</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/imprint.html">Imprint</a>
+                    <span style="color: rgba(255,255,255,0.3);">|</span>
+                    <a href="/legal/ai-disclaimer.html">AI Disclaimer</a>
+                </div>
+                <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">&copy; 2025 JAFF STUDIO. All rights reserved.</p>
+                <p style="color: rgba(255,255,255,0.4); font-size: 0.85rem; margin-top: 10px;">Swiss-based AI Agency | Compliant with nFADP</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">↑</button>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/41779075945" target="_blank" class="whatsapp-widget">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="/assets/js/three-background.js"></script>
+    <script src="/assets/js/translations.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>
